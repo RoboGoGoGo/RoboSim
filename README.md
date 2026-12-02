@@ -4,7 +4,7 @@ A curated directory of **robot simulators, physics engines, virtual task
 environments and simulation resources**. It prioritizes open-source projects
 and identifies important asset, runtime and model-license differences.
 
-**41 projects and resources · source review: 2026-12-02.**
+**42 projects and resources · source review: 2026-12-02.**
 
 ## Contents
 
@@ -17,7 +17,7 @@ and identifies important asset, runtime and model-license differences.
 - [Soft-body and deformable-object simulation](#soft-body-and-deformable-object-simulation)
 - [Robot models and procedural scene tools](#robot-models-and-procedural-scene-tools)
 - [World models and predictive simulation tools](#world-models-and-predictive-simulation-tools)
-- [Related benchmark with a custom research license](#related-benchmark-with-a-custom-research-license)
+- [Related simulators and benchmarks with custom licenses](#related-simulators-and-benchmarks-with-custom-licenses)
 - [Choosing an environment](#choosing-an-environment)
 - [Review notes](#review-notes) · [Contributing](#contributing) · [License](#license)
 
@@ -31,8 +31,8 @@ link to the inspected upstream license files.
 
 The license column describes the linked code or materials, not every dependency,
 asset, dataset or checkpoint used with them. Public source and free downloads
-alone do not establish unrestricted reuse. A custom-license research benchmark
-is listed separately, and world-model tools are identified as learned components.
+alone do not establish unrestricted reuse. Projects with proprietary engine or custom research licenses are listed
+separately, and world-model tools are identified as learned components.
 
 ## Physics engines and simulation backends
 
@@ -124,13 +124,15 @@ learned rollouts against held-out real or simulator interactions.
 | [NVIDIA Cosmos](<https://github.com/NVIDIA/Cosmos>) | World-model tooling for physical AI, including video/world prediction and robot-oriented learned simulation. | [OpenMDW-1.1](<https://github.com/NVIDIA/Cosmos/blob/main/LICENSE>) — Links the current Cosmos repository. Check the chosen model, checkpoint, conditioning interface and dependencies. |
 | [V-JEPA 2](<https://github.com/facebookresearch/vjepa2>) | Video representation learning and the action-conditioned V-JEPA 2-AC robot world model. | [MIT, with Apache-2.0 portions](<https://github.com/facebookresearch/vjepa2/blob/main/LICENSE>) — A predictive-learning/planning component; inspect the specific checkpoint and action-conditioning workflow. |
 
-## Related benchmark with a custom research license
+## Related simulators and benchmarks with custom licenses
 
-This entry is included for discoverability with its restrictions visible. It is
-outside the open-source shortlist above.
+These entries are included for discoverability with their licensing boundaries
+visible. Public examples or bindings can have a different license from the
+simulation engine they use.
 
 | Project · official source | What it provides | Upstream license and practical conditions |
 |---|---|---|
+| [RaiSim2](<https://github.com/raisimTech/raisim2Lib>) | Robotics physics engine distributed as binary packages, with C++ examples, Python bindings and raisimGymTorch learning utilities. | [Component licensing](<https://github.com/raisimTech/raisim2Lib/blob/main/LICENSE.md>) / [COPYING](<https://github.com/raisimTech/raisim2Lib/blob/main/COPYING>) — Proprietary engine with license/activation requirements; specified example, binding and helper directories are MIT-licensed. Assets and third-party components retain their own terms. |
 | [RLBench](<https://github.com/stepjam/RLBench>) | Vision-guided robot-learning tasks and demonstration generation using CoppeliaSim/PyRep. | [Custom research agreement](<https://github.com/stepjam/RLBench/blob/master/LICENSE>) — The inspected license limits use to non-commercial/internal/academic research. It is not labeled permissive open source here; CoppeliaSim has separate terms. |
 
 ## Choosing an environment
@@ -179,6 +181,11 @@ not all installed, benchmarked or tested on hardware as part of this work.
   that direct users to it; its source/models declare OpenMDW-1.1. V-JEPA 2 states
   MIT for most of its code with specified Apache-2.0 portions. Check each selected
   model and artifact rather than applying one label to unrelated releases.
+- **RaiSim2:** the public distribution contains engine binaries and headers alongside
+  example/binding source. `COPYING` identifies the engine as proprietary;
+  `LICENSE.md` assigns MIT to specified helper directories and separate terms to
+  bundled resources. Follow the [publisher's activation guide](https://raisim.com/sections/License.html)
+  for engine access.
 - **RLBench:** the inspected custom agreement restricts commercial use. It is
   listed separately with its CoppeliaSim/PyRep dependencies.
 
