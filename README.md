@@ -5,7 +5,8 @@ environments and simulation resources**. It includes open-source projects under
 Apache, BSD, GPL, LGPL, MIT and other licenses, and identifies asset, runtime and
 model-license differences.
 
-**67 projects and resources · source review: 2026-12-02.**
+**70 projects and resources.** Baseline source review: **2026-12-02**;
+asset/data-generation sources updated **2026-12-05**.
 
 ## Contents
 
@@ -20,6 +21,7 @@ model-license differences.
 - [Robot models and procedural scene tools](#robot-models-and-procedural-scene-tools)
 - [World models and predictive simulation tools](#world-models-and-predictive-simulation-tools)
 - [Related simulators with additional licensing or access conditions](#related-simulators-with-additional-licensing-or-access-conditions)
+- [Assets, demonstrations and generation paths](#assets-demonstrations-and-generation-paths)
 - [Choosing an environment](#choosing-an-environment)
 - [Review notes](#review-notes) · [Contributing](#contributing) · [License](#license)
 
@@ -74,7 +76,7 @@ explicitly. World-model tools are labeled as learned components.
 | [Gymnasium-Robotics](<https://github.com/Farama-Foundation/Gymnasium-Robotics>) | MuJoCo robotic environments using Gymnasium, including manipulation and goal-conditioned tasks. | [MIT](<https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/main/LICENSE>) — Environment IDs, observation dictionaries and action spaces are part of the task contract. |
 | [Isaac Lab Arena](<https://github.com/isaac-sim/IsaacLab-Arena>) | Composable robotics environments and policy-evaluation workflows built on Isaac Lab. | [Apache-2.0 code](<https://github.com/isaac-sim/IsaacLab-Arena/blob/main/LICENSE.md>) — Upstream labels the inspected release alpha, with unstable APIs; Isaac Lab/Sim and assets have separate requirements. |
 | [LIBERO](<https://github.com/Lifelong-Robot-Learning/LIBERO>) | Manipulation task suites for multitask transfer and lifelong robot learning. | [MIT](<https://github.com/Lifelong-Robot-Learning/LIBERO/blob/master/LICENSE>) — MuJoCo/robosuite environment dependencies, demonstrations and task assets need compatible versions. |
-| [ManiSkill](<https://github.com/haosulab/ManiSkill>) | SAPIEN-based robot manipulation and training, with parallel simulation and visual data collection. | [Apache-2.0 code](<https://github.com/haosulab/ManiSkill/blob/main/LICENSE>) — The README separately identifies asset licensing, including CC BY-NC 4.0. |
+| [ManiSkill](<https://github.com/mani-skill/ManiSkill>) | SAPIEN-based robot manipulation and training, with parallel simulation and visual data collection. | [Apache-2.0 code](<https://github.com/mani-skill/ManiSkill/blob/main/LICENSE>) — The README separately identifies asset licensing, including CC BY-NC 4.0. |
 | [Meta-World](<https://github.com/Farama-Foundation/Metaworld>) | Continuous-control manipulation benchmarks for multitask and meta reinforcement learning. | [MIT](<https://github.com/Farama-Foundation/Metaworld/blob/main/LICENSE>) — Use the maintained Farama project and its documented benchmark/version definitions. |
 | [RoboCasa](<https://github.com/robocasa/robocasa>) | Kitchen and everyday manipulation simulation; current releases include RoboCasa365. | [MIT code](<https://github.com/robocasa/robocasa/blob/main/LICENSE>) — Environment versions, assets, human demonstrations and generated data are distinct artifacts. |
 | [robosuite](<https://github.com/ARISE-Initiative/robosuite>) | MuJoCo-based manipulation environments with robot composition, controllers and teleoperation tools. | [MIT](<https://github.com/ARISE-Initiative/robosuite/blob/master/LICENSE>) — Task definitions, camera observations and action/controller configuration must match the policy. |
@@ -145,7 +147,10 @@ explicitly. World-model tools are labeled as learned components.
 
 | Project · official source | What it provides | Upstream license and practical conditions |
 |---|---|---|
-| [MuJoCo Menagerie](<https://github.com/google-deepmind/mujoco_menagerie>) | Robot and sensor models for MuJoCo, with model-specific examples and metadata. | [Per-model licenses](<https://github.com/google-deepmind/mujoco_menagerie/blob/main/LICENSE>) — Each model directory has its own license; do not infer one asset license from the repository name. |
+| [EmbodiedGen](https://github.com/HorizonRobotics/EmbodiedGen) | Image/text-to-asset and scene-generation tools with physics-oriented model preparation and simulator conversion paths. | [Apache-2.0 code](https://github.com/HorizonRobotics/EmbodiedGen/blob/master/LICENSE) — Model weights/services and source assets have separate terms; generated geometry needs physical/task qualification. |
+| [MuJoCo Menagerie](<https://github.com/google-deepmind/mujoco_menagerie>) | Curated robot/sensor models derived from third-party descriptions, with MJCF, meshes, example scenes and model-specific provenance. It does not supply a general demonstration dataset. | [Per-model licenses](<https://github.com/google-deepmind/mujoco_menagerie/blob/main/LICENSE>) — Each model directory has its own license; do not infer one asset license from the repository name. |
+| [NVIDIA kitchen manipulation MJCF assets](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF) | Object and fixture collections with native MJCF, textures and decomposed collision meshes. | [CC BY 4.0 dataset card](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-Manipulation-Objects-Kitchen-MJCF) — Category archives contain individual model variants; a physical asset still needs robot/controller and task bindings. |
+| [ObjaTHOR](https://github.com/allenai/objathor) | External-asset annotation/import tooling for AI2-THOR. | [Apache-2.0 code](https://github.com/allenai/objathor/blob/main/LICENSE) — THOR-oriented pipeline; original object licenses, simulator dependencies and conversion requirements remain separate. |
 | [ProcTHOR](<https://github.com/allenai/procthor>) | Procedural generation of interactive houses for AI2-THOR. | [Apache-2.0 code](<https://github.com/allenai/procthor/blob/main/LICENSE>) — A scene-generation layer; simulator dependencies and generated/third-party scene assets need separate review. |
 
 ## World models and predictive simulation tools
@@ -173,6 +178,24 @@ are stated explicitly.
 | [RaiSim2](<https://github.com/raisimTech/raisim2Lib>) | Robotics physics engine distributed as binary packages, with C++ examples, Python bindings and raisimGymTorch learning utilities. | [Component licensing](<https://github.com/raisimTech/raisim2Lib/blob/main/LICENSE.md>) / [COPYING](<https://github.com/raisimTech/raisim2Lib/blob/main/COPYING>) — Proprietary engine with license/activation requirements; specified example, binding and helper directories are MIT-licensed. Assets and third-party components retain their own terms. |
 | [RLBench](<https://github.com/stepjam/RLBench>) | Vision-guided robot-learning tasks and demonstration generation using CoppeliaSim/PyRep. | [Custom research agreement](<https://github.com/stepjam/RLBench/blob/master/LICENSE>) — The inspected license limits use to non-commercial/internal/academic research. It is not labeled permissive open source here; CoppeliaSim has separate terms. |
 
+## Assets, demonstrations and generation paths
+
+| Project | Where the content comes from | Published reuse path |
+|---|---|---|
+| [ManiSkill](https://maniskill.readthedocs.io/en/latest/user_guide/data_collection/index.html) | Task programs, motion planning, teleoperation and policy rollouts. | [Download HDF5/JSON demonstrations](https://maniskill.readthedocs.io/en/latest/user_guide/datasets/demos.html) or use collection tools. Compact trajectories can need native replay for images. |
+| [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) | Curated third-party robot descriptions adapted to native MJCF, with per-model conversion notes. | Reuse robot/model files under their individual licenses; provide a controller, sensors and task before collecting robot demonstrations. |
+| [RoboCasa](https://robocasa.ai/docs/build/html/assets/objects.html) | Curated and generated object assets; robot behavior from human demonstrations and MimicGen augmentation. | [Asset installation](https://robocasa.ai/docs/build/html/introduction/installation.html) and [task-selective LeRobot datasets](https://robocasa.ai/docs/build/html/datasets/using_datasets.html). Preserve human/generated and pretraining/target distinctions. |
+| [RoboTwin](https://robotwin-platform.github.io/doc/usage/collect-data.html) | Task scripts, native motion planning and configured scene/embodiment variation. | Download pre-collected XPolicyLab trajectories or rerun collection; follow the documented legacy HDF5 migration and LeRobot conversion paths. |
+
+Asset import, trajectory replay and running a learned policy are separate
+integration steps. Preserve native robot/controller identity, action units and
+frames, control frequency, camera names, reset conditions and success checks.
+A dataset conversion should not silently change embodiment or retarget actions.
+For asset conversion and generator tooling see
+[Awesome Robotics Software and Tools](https://github.com/RoboGoGoGo/RoboTools#asset-preparation-and-data-generation);
+for source datasets and object collections see
+[Awesome Robot Datasets and Data Resources](https://github.com/RoboGoGoGo/RoboData#simulation-assets-and-robot-models).
+
 ## Choosing an environment
 
 Start with the task and robot interface you need to study. Identify the available
@@ -197,6 +220,8 @@ is supplied. Listing a project here does not claim integration with another app.
 Official READMEs, selected documentation and upstream license files were screened
 on **2026-12-02**. This is a source-level directory review: these simulators were
 not all installed, benchmarked or tested on hardware as part of this work.
+The asset/generation additions and selected demonstration routes were checked
+on **2026-12-05**; unchanged older entries retain the baseline review date.
 
 - **Current project identities:** Genesis is listed under its current Genesis
   World repository. OmniGibson is linked through BEHAVIOR-1K. LocoMuJoCo uses the
