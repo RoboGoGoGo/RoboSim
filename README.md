@@ -7,8 +7,8 @@ environments and simulation resources**. It includes open-source projects under
 Apache, BSD, GPL, LGPL, MIT and other licenses, and identifies asset, runtime and
 model-license differences.
 
-**70 projects and resources.** Baseline source review: **2026-12-02**;
-asset/data-generation sources updated **2026-12-05**.
+**72 projects and resources.** Baseline source review: **2026-12-02**;
+asset/data-generation sources updated **2026-12-05**; new contact/deformable simulation sources checked **2026-12-06**.
 
 ## Contents
 
@@ -74,6 +74,7 @@ explicitly. World-model tools are labeled as learned components.
 
 | Project · official source | What it provides | Upstream license and practical conditions |
 |---|---|---|
+| [FINEST](https://github.com/Awilekong/FINEST) | MuJoCo/MJLab precision-insertion tasks, force-aware experts and demonstration collection. | [MIT code](https://github.com/Awilekong/FINEST/blob/main/LICENSE) — Current code documents CPU and GPU paths. Standard insertion tests start already grasped; full grasp-to-insertion behavior is a separate experimental mode. |
 | [CALVIN](<https://github.com/mees/calvin>) | Language-conditioned, long-horizon manipulation in varied simulated environments. | [MIT](<https://github.com/mees/calvin/blob/main/LICENSE>) — Use the publisher’s environment splits and corresponding demonstration/observation conventions. |
 | [Gymnasium-Robotics](<https://github.com/Farama-Foundation/Gymnasium-Robotics>) | MuJoCo robotic environments using Gymnasium, including manipulation and goal-conditioned tasks. | [MIT](<https://github.com/Farama-Foundation/Gymnasium-Robotics/blob/main/LICENSE>) — Environment IDs, observation dictionaries and action spaces are part of the task contract. |
 | [Isaac Lab Arena](<https://github.com/isaac-sim/IsaacLab-Arena>) | Composable robotics environments and policy-evaluation workflows built on Isaac Lab. | [Apache-2.0 code](<https://github.com/isaac-sim/IsaacLab-Arena/blob/main/LICENSE.md>) — Upstream labels the inspected release alpha, with unstable APIs; Isaac Lab/Sim and assets have separate requirements. |
@@ -138,6 +139,7 @@ explicitly. World-model tools are labeled as learned components.
 
 | Project · official source | What it provides | Upstream license and practical conditions |
 |---|---|---|
+| [SIM1](https://github.com/Sage-PhysicalAI/SIM1) | Dual-arm cloth manipulation and synthetic trajectory generation using Newton/Warp, with replay, filtering and rendering. | [Publisher-declared Apache-2.0 code](https://github.com/Sage-PhysicalAI/SIM1#license) — Its README separately assigns CC BY-NC-SA 4.0 to language data. Assets, generation checkpoints, Newton and rendering dependencies retain separate terms. |
 | [DiffPD](<https://github.com/mit-gfx/diff_pd_public>) | Differentiable projective-dynamics research code with deformable-body and soft-robot examples. | [MIT](<https://github.com/mit-gfx/diff_pd_public/blob/master/LICENSE>) — The publisher documents an older tested build environment; some examples require additional related code or manual setup. |
 | [DiffTactile](<https://github.com/Genesis-Embodied-AI/DiffTactile>) | Differentiable tactile/contact simulation modeling soft sensors, material behavior and manipulation. | [MIT](<https://github.com/Genesis-Embodied-AI/DiffTactile/blob/main/LICENSE>) — A specialized contact-learning simulator; validate the chosen sensor/material model and runtime. |
 | [PyElastica](<https://github.com/GazzolaLab/PyElastica>) | Cosserat-rod simulation of slender structures, assemblies and soft-robot systems. | [MIT](<https://github.com/GazzolaLab/PyElastica/blob/master/LICENSE>) — A specialized mechanics framework; actuators, constraints and visualization are configured for each model. |
