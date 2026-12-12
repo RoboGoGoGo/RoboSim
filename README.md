@@ -10,6 +10,8 @@ model-license differences.
 **73 projects and resources.** Baseline source review: **2026-12-02**;
 asset/data-generation sources updated **2026-12-05**; new contact/deformable simulation sources checked **2026-12-06**; selected physics-engine and simulator releases checked **2026-12-07**.
 
+**Evaluation tip.** For a repeatable comparison, fix the simulator version, physics settings, camera configuration and reset state. Replay a known case after an engine update to measure drift before evaluating a new policy.
+
 ## Contents
 
 - [Physics engines and simulation backends](#physics-engines-and-simulation-backends)
