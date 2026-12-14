@@ -2,13 +2,17 @@
 
 **Website directory:** [Browse on RoboGoGoGo](https://robogogogo.com/resource/robosim/).
 
+**Broader discovery:** [Awesome Physics Simulation Labs and Companies](PHYSICS-LABS.md)
+collects 32 research groups, public programs, startups and engineering vendors
+across fluids, solids, materials, weather, medical simulation, graphics and physics AI.
+
 A curated directory of **robot simulators, physics engines, virtual task
 environments and simulation resources**. It includes open-source projects under
 Apache, BSD, GPL, LGPL, MIT and other licenses, and identifies asset, runtime and
 model-license differences.
 
-**73 projects and resources.** Baseline source review: **2026-12-02**;
-asset/data-generation sources updated **2026-12-05**; new contact/deformable simulation sources checked **2026-12-06**; selected physics-engine and simulator releases checked **2026-12-07**.
+**74 projects and resources.** Baseline source review: **2026-12-02**;
+asset/data-generation sources updated **2026-12-05**; new contact/deformable simulation sources checked **2026-12-06**; selected physics-engine and simulator releases checked **2026-12-07**; RoboDK checked **2026-12-14**.
 
 **Evaluation tip.** For a repeatable comparison, fix the simulator version, physics settings, camera configuration and reset state. Replay a known case after an engine update to measure drift before evaluating a new policy.
 
@@ -27,6 +31,7 @@ asset/data-generation sources updated **2026-12-05**; new contact/deformable sim
 - [Related simulators with additional licensing or access conditions](#related-simulators-with-additional-licensing-or-access-conditions)
 - [Assets, demonstrations and generation paths](#assets-demonstrations-and-generation-paths)
 - [Choosing an environment](#choosing-an-environment)
+- [Physics simulation labs and companies](PHYSICS-LABS.md)
 - [Review notes](#review-notes) · [Contributing](#contributing) · [License](#license)
 
 ## Reading the list
@@ -184,6 +189,7 @@ are stated explicitly.
 | [HoloOcean](<https://byu-holoocean.github.io/holoocean-docs/develop/index.html>) | Unreal-based marine robotics simulation with underwater sensors, sonar and configurable missions. | [Publisher access requirements](<https://byu-holoocean.github.io/holoocean-docs/develop/usage/installation.html>) — Repository access requires linked Epic Games/GitHub accounts. Source license not inspected in this review; follow the publisher’s access and Unreal terms. |
 | [RaiSim2](<https://github.com/raisimTech/raisim2Lib>) | Robotics physics engine distributed as binary packages, with C++ examples, Python bindings and raisimGymTorch learning utilities. | [Component licensing](<https://github.com/raisimTech/raisim2Lib/blob/main/LICENSE.md>) / [COPYING](<https://github.com/raisimTech/raisim2Lib/blob/main/COPYING>) — Proprietary engine with license/activation requirements; specified example, binding and helper directories are MIT-licensed. Assets and third-party components retain their own terms. |
 | [RLBench](<https://github.com/stepjam/RLBench>) | Vision-guided robot-learning tasks and demonstration generation using CoppeliaSim/PyRep. | [Custom research agreement](<https://github.com/stepjam/RLBench/blob/master/LICENSE>) — The inspected license limits use to non-commercial/internal/academic research. It is not labeled permissive open source here; CoppeliaSim has separate terms. |
+| [RoboDK](https://robodk.com/index) | Industrial robot/workcell simulation and offline programming, including CAD/CAM workflows and program generation for robot controllers. | [Proprietary software agreement](https://robodk.com/license-agreement) — [Basic Guide](https://robodk.com/doc/en/Basic-Guide.html) and license excerpts inspected on 2026-12-14; advanced features and usage depend on the selected license. Review contact/force dynamics separately for tasks that require them. |
 
 ## Assets, demonstrations and generation paths
 
@@ -277,7 +283,9 @@ For research organizations, see [Awesome Robot Research Labs and Startups](https
 
 ## Contributing
 
-Keep the directory in the single root README.
+Keep simulator and tool entries in the root README. The companion
+[physics simulation organization directory](PHYSICS-LABS.md) covers research
+groups and companies across physical domains, with its own counts and review notes.
 
 - Link official source and documentation, state the project's role and summarize
   its actual robotics use.
