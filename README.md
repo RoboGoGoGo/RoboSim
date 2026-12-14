@@ -7,8 +7,8 @@ environments and simulation resources**. It includes open-source projects under
 Apache, BSD, GPL, LGPL, MIT and other licenses, and identifies asset, runtime and
 model-license differences.
 
-**73 projects and resources.** Baseline source review: **2026-12-02**;
-asset/data-generation sources updated **2026-12-05**; new contact/deformable simulation sources checked **2026-12-06**; selected physics-engine and simulator releases checked **2026-12-07**.
+**74 projects and resources.** Baseline source review: **2026-12-02**;
+asset/data-generation sources updated **2026-12-05**; new contact/deformable simulation sources checked **2026-12-06**; selected physics-engine and simulator releases checked **2026-12-07**; Elastra source checked **2026-12-14**.
 
 ## Contents
 
@@ -143,6 +143,7 @@ explicitly. World-model tools are labeled as learned components.
 | [SIM1](https://github.com/Sage-PhysicalAI/SIM1) | Dual-arm cloth manipulation and synthetic trajectory generation using Newton/Warp, with replay, filtering and rendering. | [Publisher-declared Apache-2.0 code](https://github.com/Sage-PhysicalAI/SIM1#license) — Its README separately assigns CC BY-NC-SA 4.0 to language data. Assets, generation checkpoints, Newton and rendering dependencies retain separate terms. |
 | [DiffPD](<https://github.com/mit-gfx/diff_pd_public>) | Differentiable projective-dynamics research code with deformable-body and soft-robot examples. | [MIT](<https://github.com/mit-gfx/diff_pd_public/blob/master/LICENSE>) — The publisher documents an older tested build environment; some examples require additional related code or manual setup. |
 | [DiffTactile](<https://github.com/Genesis-Embodied-AI/DiffTactile>) | Differentiable tactile/contact simulation modeling soft sensors, material behavior and manipulation. | [MIT](<https://github.com/Genesis-Embodied-AI/DiffTactile/blob/main/LICENSE>) — A specialized contact-learning simulator; validate the chosen sensor/material model and runtime. |
+| [Elastra](https://github.com/WhymustIhaveaname/elastra) | MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies. Includes residual stand-up policies for the Unitree G1. | [MIT code](https://github.com/WhymustIhaveaname/elastra/blob/main/LICENSE) — Python 3.13, CPU only. Robot models, original controllers and reference motions are downloaded separately under their own terms; see its THIRD_PARTY.md. |
 | [PyElastica](<https://github.com/GazzolaLab/PyElastica>) | Cosserat-rod simulation of slender structures, assemblies and soft-robot systems. | [MIT](<https://github.com/GazzolaLab/PyElastica/blob/master/LICENSE>) — A specialized mechanics framework; actuators, constraints and visualization are configured for each model. |
 | [SOFA](<https://github.com/sofa-framework/sofa>) | Finite-element and interactive multi-physics simulation for soft robotics and medical applications. | [LGPL-2.1-or-later core](<https://github.com/sofa-framework/sofa/blob/master/LICENSE-LGPL.md>) — Some applications/tutorials are GPL; plugins and components can specify additional licenses. |
 | [SoftGym](<https://github.com/Xingyu-Lin/softgym>) | Fluid, cloth and rope manipulation environments with a Gym-style learning interface. | [BSD-3-Clause code](<https://github.com/Xingyu-Lin/softgym/blob/master/LICENSE.txt>) — Depends on NVIDIA FleX and a pinned research runtime; the code license does not cover that dependency. |
