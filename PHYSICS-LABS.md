@@ -147,6 +147,7 @@ an access challenge. Review dates describe our inspection, not publication dates
   describes calibration between attempts. To evaluate the simulator itself,
   compare predicted and observed contact times and object motion on new trials.
   The preview provides no downloadable simulator or contact-error measurements.
+  [Read the full feature on Persim Labs and its five piano trials](features/persim-labs-human2sim.md).
 - Vsim is linked to its robotics/simulation company domains. Other products and
   services also use the name VSim; check the exact publisher.
 - Product access notes are an overview, not an artifact license audit. Check
