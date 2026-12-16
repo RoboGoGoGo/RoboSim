@@ -5,7 +5,7 @@ companies developing physics simulation**. Coverage includes fluids, solids,
 deformable materials, molecular dynamics, weather, medical simulation, graphics,
 engineering design and learned physical models, as well as robotics.
 
-**32 organizations and research programs.** Initial primary-source review:
+**33 organizations and research programs.** Initial primary-source review:
 **2026-12-14**. This is a starting collection, organized alphabetically within
 each section. Organization counts include named programs within larger
 institutions; they are not counts of independent companies or physics engines.
@@ -19,7 +19,7 @@ institutions; they are not counts of independent companies or physics engines.
 - [University research groups](#university-research-groups) — 8
 - [Public research institutes and programs](#public-research-institutes-and-programs) — 4
 - [Industry simulation teams](#industry-simulation-teams) — 3
-- [Simulation and physics AI companies](#simulation-and-physics-ai-companies) — 12
+- [Simulation and physics AI companies](#simulation-and-physics-ai-companies) — 13
 - [Established engineering simulation vendors](#established-engineering-simulation-vendors) — 5
 - [Explore by topic](#explore-by-topic)
 - [Reading the collection](#reading-the-collection)
@@ -72,6 +72,7 @@ are not assumed. Access conditions below reflect the public pages reviewed.
 | [Luminary](https://luminary.ai/) | Industrial engineering and physics AI | Simulation and learned physical models connected to engineering data and deployment workflows. | [Platform overview](https://luminary.ai/); formerly presented as Luminary Cloud, whose homepage redirects here. |
 | [Navier AI](https://www.navier.ai/) | Hardware design and engineering analysis | Prism combines design, simulation and code workflows through engineering agents. | [Product and engagement overview](https://www.navier.ai/); product access and engineering services. |
 | [Neural Concept](https://www.neuralconcept.com/) | Geometry, physical performance and engineering design | Physics prediction, design comparison and optimization integrated with existing solvers and engineering tools. | [Platform overview](https://www.neuralconcept.com/platform); commercial deployment. |
+| [Persim Labs](https://persimlabs.ai/) | Hand contact and robot manipulation | Human2Sim turns video into a scene, a starting motion and a reward for practice. The team uses real trials to calibrate the simulation, then updates the controller in simulation. | [Human2Sim and transfer experiments](https://persimlabs.ai/blog/announcement/#human2sim) · Research preview with a model waitlist. |
 | [PhysicsX](https://www.physicsx.ai/) | Aerospace, vehicles, electronics, process and energy systems | Platform connecting simulation, physics AI, data and engineering applications. | [Platform and industry overview](https://www.physicsx.ai/); commercial offering. |
 | [Quanscient](https://quanscient.com/) | Coupled engineering multiphysics | Cloud numerical solver, Python workflows and learned surrogates for design exploration. | [Allsolve and MultiphysicsAI overview](https://quanscient.com/); commercial service. |
 | [SimScale](https://www.simscale.com/) | Fluids, structures, thermal systems and electromagnetics | Cloud engineering simulation, physics AI and workflow integration. | [Physics and platform overview](https://www.simscale.com/); account, project and plan conditions apply. |
@@ -100,6 +101,7 @@ are not assumed. Access conditions below reflect the public pages reviewed.
 | Learned physics and scientific machine learning | MIT CDFG, MIT Julia Lab, Google DeepMind, BeyondMath, Emmi AI, Luminary, Neural Concept, PhysicsX |
 | Differentiable and GPU numerical methods | NVIDIA Warp, UCLA AIVC, Flexcompute, MIT Julia Lab |
 | Electromagnetics and coupled engineering physics | Flexcompute, Quanscient, COMSOL, Ansys, SIMULIA, Simcenter |
+| Robot manipulation and transfer to hardware | Persim Labs, Vsim, RoboDK |
 | Engineering workflows and virtual commissioning | RoboDK, Navier AI, JuliaHub, Simcenter |
 
 ## Reading the collection
@@ -125,7 +127,8 @@ tests. Inclusion identifies relevant work, with no implied performance ranking.
 
 ## Source review notes
 
-All row sources were checked on **2026-12-14**. An **overview** means the linked
+We checked the original 32 entries on **2026-12-14** and Persim Labs on
+**2026-12-16**. An **overview** means the linked
 primary-source page or repository description was read. **Excerpt** means an
 indexed official passage was inspected where direct retrieval failed or returned
 an access challenge. Review dates describe our inspection, not publication dates.
@@ -139,6 +142,11 @@ an access challenge. Review dates describe our inspection, not publication dates
   maintained commercial product. Disney's source describes a production team.
 - Emmi AI's own site reports joining Mistral AI. Luminary Cloud redirects to
   Luminary; Ansys redirects to a Synopsys domain. Each is counted once here.
+- Persim Labs shows a simulated hand beside physical footage for a light bulb
+  task. The [transfer section](https://persimlabs.ai/blog/announcement/#closing-loop)
+  describes calibration between attempts. To evaluate the simulator itself,
+  compare predicted and observed contact times and object motion on new trials.
+  The preview provides no downloadable simulator or contact-error measurements.
 - Vsim is linked to its robotics/simulation company domains. Other products and
   services also use the name VSim; check the exact publisher.
 - Product access notes are an overview, not an artifact license audit. Check

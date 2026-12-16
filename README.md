@@ -3,8 +3,9 @@
 **Website directory:** [Browse on RoboGoGoGo](https://robogogogo.com/resource/robosim/).
 
 **Broader discovery:** [Awesome Physics Simulation Labs and Companies](PHYSICS-LABS.md)
-collects 32 research groups, public programs, startups and engineering vendors
+collects 33 research groups, public programs, startups and engineering vendors
 across fluids, solids, materials, weather, medical simulation, graphics and physics AI.
+It includes [Persim Labs](https://persimlabs.ai/blog/announcement/#human2sim) and its work on reconstructing robot practice environments from human video.
 
 A curated directory of **robot simulators, physics engines, virtual task
 environments and simulation resources**. It includes open-source projects under
