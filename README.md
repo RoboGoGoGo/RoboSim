@@ -303,3 +303,10 @@ groups and companies across physical domains, with its own counts and review not
 The original directory content in this repository is licensed under the
 [MIT License](LICENSE). Linked simulators, code, assets, datasets and models
 retain their respective publishers' licenses and access conditions.
+
+## Licensing of original work
+
+Original software is available under [Apache-2.0](LICENSE-APACHE); original
+documentation and media are available under [CC BY 4.0](LICENSE-CONTENT).
+See [LICENSING.md](LICENSING.md) for scope, existing licenses and third-party
+exceptions.
